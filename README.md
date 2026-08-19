@@ -23,12 +23,12 @@ Every developer needs ai error parser — but existing tools are either too comp
 
 ## Features
 
-- **Parse stack traces from any language** — Parse stack traces from any language
-- **AI-powered error explanations** — AI-powered error explanations
-- **Fix suggestions with code examples** — Fix suggestions with code examples
-- **Pattern detection across log files** — Pattern detection across log files
-- **Integration with popular logging frameworks** — Integration with popular logging frameworks
-- **Export analysis to JSON/HTML** — Export analysis to JSON/HTML
+- Parse stack traces from any language
+- AI-powered error explanations
+- Fix suggestions with code examples
+- Pattern detection across log files
+- Integration with popular logging frameworks
+- Export analysis to JSON/HTML
 
 ## Quick Start
 
