@@ -1,153 +1,91 @@
 # AI Error Parser
 
-Parse and analyze error logs with AI - get instant explanations and fix suggestions for any error.
+![CI](https://github.com/Qyroxen/AI-Error-Parser/actions/workflows/ci.yml/badge.svg) ![Go](https://img.shields.io/badge/Go-1.23+-00ADD8?style=flat&logo=go) ![License](https://img.shields.io/badge/License-MIT-yellow.svg) ![Stars](https://img.shields.io/github/stars/Qyroxen/AI-Error-Parser?style=social)
 
-[![Go Version](https://img.shields.io/badge/Go-1.23%2B-00ADD8?style=flat&logo=go)](https://go.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
-[![CI](https://github.com/Qyroxen/ai-error-parser/actions/workflows/ci.yml/badge.svg)](https://github.com/Qyroxen/ai-error-parser/actions/workflows/ci.yml)
+> Parse and understand error messages with AI - never Google error messages again
 
-> Parse and analyze error logs with AI - get instant explanations and fix suggestions for any error.
+[![Star Badge](https://img.shields.io/github/stars/Qyroxen/AI-Error-Parser?style=social)](https://github.com/Qyroxen/AI-Error-Parser/stargazers)
 
 ## What is it?
 
-AI Error Parser is a command-line tool built with Go that helps developers parse and analyze error logs with ai - get instant explanations and fix suggestions for any error. It's designed to be fast, reliable, and easy to use.
+AI Error Parser takes cryptic error messages and explains them in plain English with fix suggestions.
 
-## Why?
+## Why should you care?
 
-Every developer needs ai error parser — but existing tools are either too complex, too slow, or require cloud dependencies. We built AI Error Parser to be:
-- **Fast** — Written in Go for maximum performance
-- **Offline** — No cloud dependencies, your data stays on your machine
-- **Simple** — Clean CLI interface with sensible defaults
-- **Extensible** — Easy to customize and integrate into your workflow
+Error messages are often cryptic and unhelpful. This tool makes them understandable.
+
+## Demo
+
+```bash
+./ai-error-parser parse "fatal error: all goroutines are asleep - deadlock!"
+```
+
+**Output:**
+```
+Error Explanation:
+  Type: Runtime Error
+  Cause: All goroutines are blocked, creating a deadlock
+  Fix: Ensure at least one goroutine can proceed (check channel operations)
+```
 
 ## Features
 
-- Parse stack traces from any language
-- AI-powered error explanations
-- Fix suggestions with code examples
-- Pattern detection across log files
-- Integration with popular logging frameworks
-- Export analysis to JSON/HTML
+- Parse any error message
+- Plain English explanations
+- Fix suggestions
+- Works with any programming language
+- CLI and library usage
 
 ## Quick Start
 
-### Prerequisites
-
-- Go 1.23 or later
-
-### Install
-
 ```bash
-# Install with go install
-go install github.com/Qyroxen/ai-error-parser@latest
-
-# Or build from source
-git clone https://github.com/Qyroxen/ai-error-parser.git
-cd ai-error-parser
+# Install
+git clone https://github.com/Qyroxen/AI-Error-Parser.git
+cd AI-Error-Parser
 go build -o ai-error-parser .
-```
 
-### Usage
-
-```bash
-# Basic usage
-.ai-error-parser --help
-
-# Example
-./ai-error-parser parse --input error.log --verbose
-```
-
-## Output
-
-```
-AI Error Parser v1.0.0
-
-Scanning...
-
-✓ Analysis complete
-✓ Results ready
-
-{
-  "status": "success",
-  "results": [...]
-}
-```
-
-## Configuration
-
-Create a `.config.yaml` file in your project root:
-
-```yaml
-# Configuration options
-verbose: true
-output: json
-timeout: 30s
+# Run
+./ai-error-parser "error message here"
 ```
 
 ## CLI Flags
 
-```
-ai error parser [command]
-
-Flags:
-  --path string      Target path (default ".")
-  --format string    Output format: json, text (default "text")
-  --verbose          Enable verbose output
-  --config string    Config file path
-  --output string    Output file path
-```
+| Flag | Description | Default |
+|------|-------------|---------|
+| `--error` | Error message to parse | (required) |
+| `--context` | Additional context | `none` |
+| `--lang` | Programming language | `auto` |
+| `--fix` | Suggest fixes | `true` |
 
 ## Examples
 
-### Basic Example
+# Parse a Go error
+./ai-error-parser parse "concurrent map read and map write"
 
-```bash
-.ai-error-parser --path ./src
-```
+# Parse with context
+./ai-error-parser parse "undefined reference" --context "compiling main.go"
 
-### Advanced Example
-
-```bash
-.ai-error-parser --path ./src --format json --output report.json --verbose
-```
-
-### CI/CD Integration
-
-```yaml
-# .github/workflows/ci.yml
-- name: Run AI Error Parser
-  run: |
-    go install github.com/Qyroxen/ai-error-parser@latest
-    ai-error-parser --path . --format json --output report.json
-```
-
-## Documentation
-
-- [Getting Started](docs/getting-started.md)
-- [Configuration](docs/configuration.md)
-- [API Reference](docs/api-reference.md)
-- [Examples](examples/)
-- [Contributing](CONTRIBUTING.md)
+# Parse Python error
+./ai-error-parser parse "TypeError: argument of type 'int' is not iterable" --lang python
 
 ## Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Author
-
-**Qyroxen** - [GitHub](https://github.com/Qyroxen)
-
 ---
 
-**Found this useful?** Give it a ⭐ on GitHub!
+<p align="center">
+  <a href="https://github.com/Qyroxen/AI-Error-Parser/stargazers">
+    <img src="https://img.shields.io/github/stars/Qyroxen/AI-Error-Parser?style=social" alt="Star this repo">
+  </a>
+  <a href="https://github.com/Qyroxen/AI-Error-Parser/network/members">
+    <img src="https://img.shields.io/github/forks/Qyroxen/AI-Error-Parser?style=social" alt="Fork this repo">
+  </a>
+  <a href="https://github.com/Qyroxen/AI-Error-Parser/issues">
+    <img src="https://img.shields.io/github/issues/Qyroxen/AI-Error-Parser" alt="Issues">
+  </a>
+</p>
