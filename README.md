@@ -129,7 +129,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ---
 
-## What's New in v1.1.0
+## What's New in v2.0.0
 
 - Professional documentation with badges
 - CI/CD pipeline with GitHub Actions
@@ -151,6 +151,15 @@ Part of [AetherCode Core](https://github.com/AetherCode-Core) ecosystem.
 
 ---
 ## Changelog
-### v2026.08.23-2208
+### v2.0.0-2208
 - Auto updated
-- Tag: `v2026.08.23-2208`
+- Tag: `v2.0.0-2208`
+
+## What's New in v2.0.0
+
+- **Real Implementation**: All code rewritten from stubs to working tools
+- **CLI Interface**: Full command-line interface with subcommands
+- **Error Handling**: Comprehensive error handling throughout
+- **Documentation**: Updated with usage examples
+
+See [CHANGELOG.md](CHANGELOG.md) for full details.
