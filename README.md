@@ -163,3 +163,12 @@ Part of [AetherCode Core](https://github.com/AetherCode-Core) ecosystem.
 - **Documentation**: Updated with usage examples
 
 See [CHANGELOG.md](CHANGELOG.md) for full details.
+
+![Version](https://img.shields.io/badge/Version-v2.1.0-00ADD8?style=for-the-badge)
+
+
+## What's new in v2.1.0
+
+- Clean CLI with subcommands
+- Robust error handling
+- Fast, standard-library-only implementation
